@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DentaCare | Clínica Dental · Odontología Premium</title>
+<meta name="description" content="DentaCare: clínica dental con atención personalizada. Implantes, ortodoncia, estética dental y más. Agenda tu hora.">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap">
+<link rel="stylesheet" href="styles.css?v=20260521">
+<script>if('scrollRestoration'in history)history.scrollRestoration='manual';window.scrollTo(0,0);</script>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="#" class="nav-logo">Denta<span>Care</span></a>
+  <div class="nav-links">
+    <a href="#" data-nav="servicios">Servicios</a>
+    <a href="#" data-nav="testimonios">Testimonios</a>
+    <a href="#" data-nav="equipo">Equipo</a>
+    <a href="#" data-nav="contacto" class="nav-cta">Agenda tu Hora</a>
+  </div>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" tabindex="-1">
+  <div class="mobile-menu-inner">
+    <a href="#" data-nav="servicios" class="mobile-link">Servicios</a>
+    <a href="#" data-nav="testimonios" class="mobile-link">Testimonios</a>
+    <a href="#" data-nav="equipo" class="mobile-link">Equipo</a>
+    <a href="#" data-nav="contacto" class="mobile-link" style="color:var(--accent)">Agendar</a>
+  </div>
+</div>
+
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-img" style="background-image:url(https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&w=1400&q=80)"></div>
+    <div class="hero-mesh"></div>
+    <div class="hero-grain"></div>
+    <div class="hero-blob">
+      <svg viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M400 50C520 50 600 150 580 260C560 370 500 420 440 500C380 580 300 600 200 560C100 520 20 440 40 320C60 200 140 100 260 70C340 50 280 50 400 50Z" fill="currentColor"/>
+      </svg>
+    </div>
+  </div>
+  <div class="hero-content">
+    <h1 class="hero-title">
+      <span class="hero-title-line">Tu sonrisa,</span>
+      <span class="hero-title-line">nuestra <em>pasión</em></span>
+    </h1>
+    <p class="hero-sub">Odontología de vanguardia con profesionales que transforman vidas, una sonrisa a la vez.</p>
+    <div class="hero-actions">
+      <a href="#" data-nav="contacto" class="btn btn-primary">Agenda tu primera consulta</a>
+    </div>
+  </div>
+</section>
+
+<section class="welcome" id="welcome">
+  <div class="welcome-inner">
+    <div class="welcome-text reveal">
+      <h2>Cuidado dental con <em>alma</em></h2>
+      <p>En DentaCare combinamos tecnología de punta con un trato humano excepcional. Creemos que una visita al dentista puede —y debe— ser una experiencia placentera.</p>
+    </div>
+    <div class="welcome-stats">
+      <div class="welcome-stat reveal">
+        <span class="welcome-stat-num">12+</span>
+        <span class="welcome-stat-label">Años transformando sonrisas</span>
+      </div>
+      <div class="welcome-stat reveal">
+        <span class="welcome-stat-num">8.500+</span>
+        <span class="welcome-stat-label">Pacientes felices</span>
+      </div>
+      <div class="welcome-stat reveal">
+        <span class="welcome-stat-num">98%</span>
+        <span class="welcome-stat-label">Satisfacción</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="servicios">
+  <div class="services-inner">
+    <div class="services-header reveal">
+      <h2>Todo lo que tu sonrisa <em>necesita</em></h2>
+      <p>Seis especialidades bajo un mismo techo. Sin derivaciones, sin esperas.</p>
+    </div>
+    <div class="services-list" data-services></div>
+  </div>
+</section>
+
+<section class="testimonials" id="testimonios">
+  <div class="testimonials-header reveal">
+    <h2>Lo que dicen <em>nuestros pacientes</em></h2>
+  </div>
+  <div class="testimonials-track" data-testimonials-track>
+    <div class="testimonials-scroll" data-testimonials-scroll></div>
+  </div>
+  <div class="testimonials-dots" data-testimonials-dots></div>
+</section>
+
+<section class="team" id="equipo">
+  <div class="team-inner">
+    <div class="team-header reveal">
+      <h2>Conoce a tu <em>equipo</em></h2>
+      <p>Profesionales apasionados por cuidar tu salud bucal.</p>
+    </div>
+    <div class="team-grid" data-team></div>
+  </div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="contact-inner">
+    <div class="contact-form-wrap reveal">
+      <h2>Agenda tu <em>consulta</em></h2>
+      <p>Déjanos tus datos y te contactamos en menos de 24 horas.</p>
+      <form class="contact-form">
+        <input type="text" placeholder="Nombre completo" class="form-input" required>
+        <input type="email" placeholder="Email" class="form-input" required>
+        <input type="tel" placeholder="Teléfono" class="form-input" required>
+        <select class="form-input">
+          <option value="">Servicio de interés</option>
+          <option>Limpieza</option>
+          <option>Ortodoncia</option>
+          <option>Implantes</option>
+          <option>Estética Dental</option>
+          <option>Endodoncia</option>
+          <option>Odontopediatría</option>
+          <option>Otro</option>
+        </select>
+        <button type="submit" class="btn btn-primary btn-full">Solicitar Hora</button>
+      </form>
+    </div>
+    <div class="contact-info reveal">
+      <div class="contact-card">
+        <span class="contact-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </span>
+        <div><strong>Av. Providencia 2345</strong><small>Providencia, Santiago</small></div>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </span>
+        <div><strong>+56 2 2456 7890</strong><small>Urgencias 24h</small></div>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </span>
+        <div><strong>Lun–Vie 9:00–19:00</strong><small>Sáb 9:00–14:00</small></div>
+      </div>
+      <a href="https://wa.me/56912345678" target="_blank" class="btn btn-whatsapp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg>
+        Escríbenos
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">Denta<span>Care</span></div>
+      <p>Odontología de vanguardia para toda la familia.</p>
+    </div>
+    <div class="footer-social">
+      <a href="https://instagram.com/dentacare" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+      </a>
+      <a href="https://facebook.com/dentacare" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="footer-bottom">&copy; 2026 DentaCare — Cuidamos tu sonrisa</div>
+</footer>
+
+<a href="https://wa.me/56912345678" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg>
+</a>
+
+<div class="mobile-bar">
+  <a href="#" data-nav="contacto" class="btn btn-primary btn-sm" style="padding:.65rem 1rem;font-size:.82rem;width:100%;justify-content:center;">Agenda tu Hora</a>
+</div>
+
+<script defer src="lib/manifest.js"></script>
+<script defer src="main.js?v=20260521"></script>
+</body>
+</html>
