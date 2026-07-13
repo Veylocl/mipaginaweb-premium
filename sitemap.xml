@@ -1,51 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mipaginaweb-premium.vercel.app/</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://kevlo.cl/</loc>
+    <lastmod>2026-06-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://mipaginaweb-premium.vercel.app/blog/</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://kevlo.cl/blog/</loc>
+    <lastmod>2026-06-30</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://kevlo.cl/landing-pages-profesionales-chile</loc>
+    <lastmod>2026-06-30</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mipaginaweb-premium.vercel.app/blog/cuanto-cuesta-pagina-web-chile</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://kevlo.cl/sitios-web-corporativos-chile</loc>
+    <lastmod>2026-06-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kevlo.cl/tiendas-online-ecommerce-chile</loc>
+    <lastmod>2026-06-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kevlo.cl/privacidad.html</loc>
+    <lastmod>2026-06-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://kevlo.cl/blog/cuanto-cuesta-pagina-web-chile</loc>
+    <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mipaginaweb-premium.vercel.app/blog/como-crear-pagina-web-para-negocio-chile</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://kevlo.cl/blog/como-crear-pagina-web-para-negocio-chile</loc>
+    <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mipaginaweb-premium.vercel.app/blog/landing-page-profesional-vs-sitio-corporativo</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://kevlo.cl/blog/landing-page-profesional-vs-sitio-corporativo</loc>
+    <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mipaginaweb-premium.vercel.app/landing-pages-profesionales-chile</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://kevlo.cl/blog/registrar-dominio-cl-precio-chile</loc>
+    <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mipaginaweb-premium.vercel.app/sitios-web-corporativos-chile</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://kevlo.cl/blog/pagina-web-para-pyme-chile</loc>
+    <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mipaginaweb-premium.vercel.app/tiendas-online-ecommerce-chile</loc>
-    <lastmod>2026-05-27</lastmod>
+    <loc>https://kevlo.cl/blog/conseguir-clientes-con-pagina-web-chile</loc>
+    <lastmod>2026-06-09</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
 </urlset>

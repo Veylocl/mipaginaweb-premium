@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mipaginaweb-premium.vercel.app/sitemap.xml
+Sitemap: https://kevlo.cl/sitemap.xml

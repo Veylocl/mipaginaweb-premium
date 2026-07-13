@@ -22,10 +22,10 @@ export default async function handler(req, res) {
       },
       body: JSON.stringify({
         from: "onboarding@resend.dev",
-        to: ["contactoveylo@gmail.com"],
-        subject: `Nuevo contacto Veylo: ${name} - ${type || "Sin tipo"}`,
+        to: ["kevlowebcontacto@gmail.com"],
+        subject: `Nuevo contacto Kevlo: ${name} - ${type || "Sin tipo"}`,
         html: `
-          <h2>Nuevo contacto desde Veylo</h2>
+          <h2>Nuevo contacto desde Kevlo</h2>
           <table style="border-collapse:collapse;width:100%;max-width:500px">
             <tr><td style="padding:8px;font-weight:600">Nombre</td><td style="padding:8px">${escape(name)}</td></tr>
             <tr><td style="padding:8px;font-weight:600">Email</td><td style="padding:8px">${escape(email)}</td></tr>
